@@ -5,6 +5,7 @@ import { map, shareReplay } from 'rxjs/operators';
 
 @Component({
   selector: 'app-navigation',
+  standalone: false,
   templateUrl: './navigation.component.html',
   styleUrls: ['./navigation.component.css']
 })
